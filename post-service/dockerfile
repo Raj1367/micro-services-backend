@@ -1,0 +1,27 @@
+# Use latest Node.js (v24) lightweight Alpine Linux image
+FROM node:24-alpine
+
+# Set working directory inside container
+# (all next commands will run inside this folder)
+WORKDIR /usr/src/app
+
+# Copy package.json and package-lock.json first
+# This helps Docker cache dependencies layer (faster builds)
+COPY package*.json ./
+
+# Install only production dependencies
+# - uses package-lock.json for exact versions
+# - faster & consistent install
+# - skips devDependencies
+RUN npm ci --only=production
+
+# Copy all remaining project files into container
+# (source code, configs, etc.)
+COPY . .
+
+# Expose port 3000 so container can accept traffic
+EXPOSE 8002
+
+# Command to start the Node.js server
+# Runs your main backend file
+CMD ["node", "src/server.js"]

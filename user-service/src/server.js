@@ -1,0 +1,67 @@
+import express from "express";
+import { configDotenv } from "dotenv";
+import { logger } from "../src/utils/logger.js";
+import { connectTODB } from "./config/connectToDb.js";
+import cors from "cors";
+import helmet from "helmet";
+import {
+  rateLimiter,
+  rateLimiterSensitiveEndPoints,
+} from "./utils/rateLimiter.js";
+import { routes } from "./routes/routes.js";
+import { errorHandler } from "./middleware/errorHandler.js";
+import cookieParser from "cookie-parser";
+
+configDotenv();
+
+const PORT = process.env.PORT;
+
+const app = express();
+app.use(express.json());
+app.use(cors({ origin: "*",credentials:true }));
+app.use(helmet());
+app.use(cookieParser());
+
+app.use((req, res, next) => {
+  logger.info(`Received ${req.method} request to ${req.url}`);
+  next();
+});
+
+app.use((req, res, next) => {
+  rateLimiter
+    .consume(req.ip)
+    .then(() => next())
+    .catch((e) => {
+      logger.warn(`rate limit exceeded`);
+      res
+        .status(429)
+        .json({ success: false, error: true, message: "Too many requests" });
+    });
+});
+
+//IP based rat6ye limiting
+app.use("/api/auth/signup", rateLimiterSensitiveEndPoints);
+app.use("/api/auth/login", rateLimiterSensitiveEndPoints);
+
+//All routes
+app.use("/api", routes);
+
+app.use(errorHandler);
+
+const startServer = async () => {
+  try {
+    connectTODB();
+
+    app.listen(PORT, () => {
+      console.log(`ist alive on PORT:${PORT}`);
+      console.log(`view here http://localhost:${PORT}`);
+      logger.info("connected to server");
+    });
+  } catch (error) {
+    logger.error("Failed to start server", error);
+    process.exit(1);
+  }
+};
+
+startServer();
+

@@ -1,0 +1,185 @@
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-19T16:26:43.399Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-19T16:26:43.407Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-19T16:26:43.468Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-19T16:26:44.617Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-19T16:26:44.625Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-19T16:26:44.641Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-19T16:26:59.729Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-19T16:26:59.737Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-19T16:26:59.744Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-19T16:27:02.007Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-19T16:27:02.015Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-19T16:27:02.031Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-19T16:27:23.070Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-19T16:27:23.087Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-19T16:27:23.094Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-19T16:27:23.124Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-19T16:27:23.124Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:32:15.676Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:32:15.684Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:32:15.699Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:32:15.705Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:32:15.705Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:34:45.597Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:34:45.606Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:34:45.621Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:34:45.627Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:34:45.627Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:34:46.991Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:34:47.008Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:34:47.014Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:34:47.021Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:34:47.021Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:34:49.274Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:34:49.282Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:34:49.295Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:34:49.302Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:34:49.303Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:35:11.123Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:35:11.131Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:35:11.145Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:35:11.151Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:35:11.152Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:35:18.962Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:35:18.970Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:35:18.977Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:35:18.983Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:35:18.983Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:35:21.584Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:35:21.600Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:35:21.608Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:35:21.613Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:35:21.614Z"}
+{"level":"info","message":"Received POST request to /api/search/createsearchpost","service":"search-service","timestamp":"2026-03-20T03:46:48.248Z"}
+{"level":"info","message":"Request body [object Object]","service":"search-service","timestamp":"2026-03-20T03:46:48.248Z"}
+{"level":"info","message":"Search post endpoint hit!","service":"search-service","timestamp":"2026-03-20T03:46:48.251Z"}
+{"$clusterTime":{"clusterTime":{"$timestamp":"7619179246170144769"},"signature":{"hash":"+KSCltWdUuNy9LxXj06o8e/pMM8=","keyId":{"high":1765467381,"low":4,"unsigned":false}}},"code":14,"codeName":"TypeMismatch","errorLabelSet":{},"errorResponse":{"$clusterTime":{"clusterTime":{"$timestamp":"7619179246170144769"},"signature":{"hash":"+KSCltWdUuNy9LxXj06o8e/pMM8=","keyId":{"high":1765467381,"low":4,"unsigned":false}}},"code":14,"codeName":"TypeMismatch","errmsg":"\"$search\" had the wrong type. Expected string, found null","ok":0,"operationTime":{"$timestamp":"7619179246170144769"}},"level":"error","message":"Error while searching post \"$search\" had the wrong type. Expected string, found null","ok":0,"operationTime":{"$timestamp":"7619179246170144769"},"service":"search-service","stack":"MongoServerError: \"$search\" had the wrong type. Expected string, found null\n    at Connection.sendCommand (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cmap/connection.js:320:27)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async Connection.command (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cmap/connection.js:344:26)\n    at async Server.command (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/sdam/server.js:208:29)\n    at async tryOperation (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/operations/execute_operation.js:216:32)\n    at async executeOperation (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/operations/execute_operation.js:80:16)\n    at async FindCursor._initialize (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/find_cursor.js:62:26)\n    at async FindCursor.cursorInit (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:620:27)\n    at async FindCursor.fetchBatch (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:654:13)\n    at async FindCursor.next (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:326:17)","timestamp":"2026-03-20T03:46:48.264Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:48:10.244Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:48:10.262Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:48:10.269Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:48:10.275Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:48:10.276Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:48:28.746Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:48:28.754Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:48:28.767Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:48:28.774Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:48:28.774Z"}
+{"level":"info","message":"Received GET request to /api/search/getallsearchposts","service":"search-service","timestamp":"2026-03-20T03:49:18.554Z"}
+{"level":"info","message":"Request body [object Object]","service":"search-service","timestamp":"2026-03-20T03:49:18.554Z"}
+{"level":"info","message":"Search post endpoint hit!","service":"search-service","timestamp":"2026-03-20T03:49:18.558Z"}
+{"$clusterTime":{"clusterTime":{"$timestamp":"7619179890415239173"},"signature":{"hash":"ECs0dOBj1nJQPrGtRk3o1gM8KE4=","keyId":{"high":1765467381,"low":4,"unsigned":false}}},"code":14,"codeName":"TypeMismatch","errorLabelSet":{},"errorResponse":{"$clusterTime":{"clusterTime":{"$timestamp":"7619179890415239173"},"signature":{"hash":"ECs0dOBj1nJQPrGtRk3o1gM8KE4=","keyId":{"high":1765467381,"low":4,"unsigned":false}}},"code":14,"codeName":"TypeMismatch","errmsg":"\"$search\" had the wrong type. Expected string, found null","ok":0,"operationTime":{"$timestamp":"7619179890415239173"}},"level":"error","message":"Error while searching post \"$search\" had the wrong type. Expected string, found null","ok":0,"operationTime":{"$timestamp":"7619179890415239173"},"service":"search-service","stack":"MongoServerError: \"$search\" had the wrong type. Expected string, found null\n    at Connection.sendCommand (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cmap/connection.js:320:27)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async Connection.command (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cmap/connection.js:344:26)\n    at async Server.command (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/sdam/server.js:208:29)\n    at async tryOperation (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/operations/execute_operation.js:216:32)\n    at async executeOperation (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/operations/execute_operation.js:80:16)\n    at async FindCursor._initialize (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/find_cursor.js:62:26)\n    at async FindCursor.cursorInit (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:620:27)\n    at async FindCursor.fetchBatch (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:654:13)\n    at async FindCursor.next (/Users/rajmhatre/Documents/javascript/NODEJS/micro-services/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:326:17)","timestamp":"2026-03-20T03:49:18.569Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:50:14.362Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:50:14.380Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:50:14.387Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:50:14.393Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:50:14.393Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:50:16.407Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:50:16.415Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:50:16.431Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:50:16.436Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:50:16.437Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:50:19.510Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:50:19.527Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:50:19.534Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:50:19.539Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:50:19.540Z"}
+{"level":"info","message":"Received GET request to /api/search/getallsearchposts","service":"search-service","timestamp":"2026-03-20T03:50:21.952Z"}
+{"level":"info","message":"Request body [object Object]","service":"search-service","timestamp":"2026-03-20T03:50:21.952Z"}
+{"level":"info","message":"Search post endpoint hit!","service":"search-service","timestamp":"2026-03-20T03:50:21.955Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T03:53:24.319Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T03:53:24.337Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T03:53:24.343Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T03:53:24.350Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T03:53:24.351Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:00:11.345Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:00:11.363Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:00:11.371Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:00:11.379Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:00:11.379Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:00:16.297Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:00:16.305Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:00:16.320Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:00:16.326Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:00:16.326Z"}
+{"level":"info","message":"Search post created 69bcc66ec08f4662d6c7c396 69bcc66ec31dd0395c03d95d","service":"search-service","timestamp":"2026-03-20T04:00:46.953Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:04:47.591Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:04:47.599Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:04:47.613Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:04:47.619Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:04:47.620Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:04:53.348Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:04:53.364Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:04:53.371Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:04:53.377Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:04:53.378Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:04:56.249Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:04:56.265Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:04:56.270Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:04:56.273Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:04:56.274Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:06:17.783Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:06:17.791Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:06:17.803Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:06:17.808Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:06:17.809Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:13:21.427Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:13:21.444Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:13:21.452Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:13:21.459Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:13:21.460Z"}
+{"level":"info","message":"Search post created 69bcc99cca5d3923d8d9cb7b 69bcc99ca2cf4b500279e364","service":"search-service","timestamp":"2026-03-20T04:14:20.163Z"}
+{"level":"info","message":"Search post created 69bcc9aaca5d3923d8d9cb7d 69bcc9aaa2cf4b500279e366","service":"search-service","timestamp":"2026-03-20T04:14:34.619Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:41:06.314Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:41:06.323Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:41:06.340Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:41:06.346Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:41:06.347Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:41:46.070Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:41:46.087Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:41:46.094Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:41:48.387Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:41:48.395Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:41:48.411Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:41:48.418Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:41:48.420Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:44:41.512Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:44:41.529Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:44:41.536Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:44:41.541Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:44:41.545Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:44:41.546Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:44:46.362Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:44:46.378Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:44:46.385Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:44:46.391Z"}
+{"level":"info","message":"Listening to events: searchpost.deleted","service":"search-service","timestamp":"2026-03-20T04:44:46.395Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:44:46.396Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:44:52.645Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:44:52.661Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:44:52.667Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:44:52.672Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:44:54.130Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:44:54.146Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:44:54.153Z"}
+{"level":"info","message":"Listening to events: searchpost.created","service":"search-service","timestamp":"2026-03-20T04:44:54.159Z"}
+{"level":"info","message":"Listening to events: searchpost.deleted","service":"search-service","timestamp":"2026-03-20T04:44:54.164Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:44:54.164Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-20T04:46:30.421Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-20T04:46:30.429Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-20T04:46:30.442Z"}
+{"level":"info","message":"Listening to events: post.created","service":"search-service","timestamp":"2026-03-20T04:46:30.447Z"}
+{"level":"info","message":"Listening to events: post.deleted","service":"search-service","timestamp":"2026-03-20T04:46:30.450Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-20T04:46:30.450Z"}
+{"level":"info","message":"Received GET request to /api/search/getallsearchposts","service":"search-service","timestamp":"2026-03-20T05:29:31.356Z"}
+{"level":"info","message":"Request body [object Object]","service":"search-service","timestamp":"2026-03-20T05:29:31.357Z"}
+{"level":"info","message":"Search post endpoint hit!","service":"search-service","timestamp":"2026-03-20T05:29:31.360Z"}
+{"level":"info","message":"Received GET request to /api/search/getallsearchposts?query=testing","service":"search-service","timestamp":"2026-03-20T05:30:15.603Z"}
+{"level":"info","message":"Request body [object Object]","service":"search-service","timestamp":"2026-03-20T05:30:15.604Z"}
+{"level":"info","message":"Search post endpoint hit!","service":"search-service","timestamp":"2026-03-20T05:30:15.605Z"}
+{"level":"info","message":"Search post created 69bcdee27ca10b6956affac4 69bcdee25c8cb1011e007150","service":"search-service","timestamp":"2026-03-20T05:45:06.180Z"}
+{"level":"info","message":"Search post deleted 69bcdee27ca10b6956affac4 69bcdee25c8cb1011e007150","service":"search-service","timestamp":"2026-03-20T05:46:43.777Z"}
+{"level":"info","message":"Search post created 69bce1bf7ca10b6956affacb 69bce1bf5c8cb1011e007153","service":"search-service","timestamp":"2026-03-20T05:57:19.723Z"}
+{"level":"info","message":"Search post deleted 69bce1bf7ca10b6956affacb 69bce1bf5c8cb1011e007153","service":"search-service","timestamp":"2026-03-20T06:08:10.405Z"}
+{"level":"info","message":"Search post created 69bce4947ca10b6956affad6 69bce4945c8cb1011e007156","service":"search-service","timestamp":"2026-03-20T06:09:24.413Z"}
+{"level":"info","message":"Search post deleted 69bce4947ca10b6956affad6 69bce4945c8cb1011e007156","service":"search-service","timestamp":"2026-03-20T06:47:12.523Z"}
+{"level":"info","message":"Search post created 69bced7c23669b2d4125535b 69bced7c5c8cb1011e007159","service":"search-service","timestamp":"2026-03-20T06:47:24.486Z"}

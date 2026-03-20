@@ -1,0 +1,939 @@
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-13T09:09:03.093Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-13T09:09:03.093Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-13T09:09:03.143Z"}
+{"level":"info","message":"Received GET request to /","service":"api-gateway","timestamp":"2026-03-13T09:10:34.521Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T09:10:34.521Z"}
+{"level":"info","message":"Received GET request to /","service":"api-gateway","timestamp":"2026-03-13T09:10:35.128Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T09:10:35.129Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-13T10:16:59.978Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T10:16:59.978Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-13T10:17:00.123Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-13T10:17:05.627Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T10:17:05.628Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-13T10:17:05.632Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-13T13:11:45.762Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-13T13:11:45.763Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-13T13:11:45.763Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-13T13:11:45.763Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:12:13.408Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:12:13.408Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-13T13:12:19.522Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:12:19.522Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-13T13:12:19.538Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-13T13:12:23.239Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-13T13:12:23.239Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-13T13:12:23.346Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:12:28.547Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:12:28.547Z"}
+{"level":"info","message":"Response received from user service 404","service":"api-gateway","timestamp":"2026-03-13T13:12:28.570Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:13:01.424Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:13:01.424Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-13T13:13:01.449Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:14:24.469Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:14:24.469Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-13T13:14:24.494Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:26:36.873Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:26:36.874Z"}
+{"level":"error","message":"Proxy error ","service":"api-gateway","timestamp":"2026-03-13T13:26:36.877Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1134:18)\n    at afterConnectMultiple (node:net:1715:7)","timestamp":"2026-03-13T13:26:36.877Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:29:36.984Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:29:36.984Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-13T13:29:36.985Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-13T13:29:45.757Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:29:45.757Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-13T13:29:45.803Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-13T13:29:48.741Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-13T13:29:48.741Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-13T13:29:48.842Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-13T13:29:57.149Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-13T13:29:57.149Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-13T13:29:57.203Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-14T04:05:17.508Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-14T04:05:17.509Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-14T04:05:17.509Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-14T04:05:17.509Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T04:05:38.785Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T04:05:38.786Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T04:05:43.444Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T04:05:43.445Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-14T04:05:53.479Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T04:06:03.607Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T04:06:03.607Z"}
+{"level":"error","message":"Proxy error ","service":"api-gateway","timestamp":"2026-03-14T04:06:03.610Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1134:18)\n    at afterConnectMultiple (node:net:1715:7)","timestamp":"2026-03-14T04:06:03.610Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T04:08:06.410Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T04:08:06.410Z"}
+{"level":"error","message":"Proxy error ","service":"api-gateway","timestamp":"2026-03-14T04:08:06.412Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1134:18)\n    at afterConnectMultiple (node:net:1715:7)","timestamp":"2026-03-14T04:08:06.412Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T04:24:17.239Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T04:24:17.239Z"}
+{"level":"error","message":"Proxy error ","service":"api-gateway","timestamp":"2026-03-14T04:24:17.242Z"}
+{"code":"ECONNREFUSED","level":"error","message":"Proxy error","service":"api-gateway","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1134:18)\n    at afterConnectMultiple (node:net:1715:7)","timestamp":"2026-03-14T04:24:17.242Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-14T05:51:59.887Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-14T05:51:59.888Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-14T05:51:59.888Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-14T05:51:59.888Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T05:52:30.056Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T05:52:30.056Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T05:52:30.153Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T05:52:38.187Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T05:52:38.187Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T05:52:38.239Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T05:52:43.668Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T05:52:43.668Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T05:52:43.674Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T05:52:44.618Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T05:52:44.618Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T05:52:44.623Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T06:09:19.310Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T06:09:19.310Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-14T06:09:19.311Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-14T06:09:28.872Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T06:09:28.872Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T06:09:28.905Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T06:09:35.118Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T06:09:35.118Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T06:09:35.191Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T06:09:40.233Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T06:09:40.233Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-14T06:09:40.280Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T06:10:45.027Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T06:10:45.027Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-14T06:10:45.080Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T06:12:17.855Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T06:12:17.855Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T06:12:17.899Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T06:12:29.900Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T06:12:29.901Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T06:12:29.933Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T06:13:52.799Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T06:13:52.800Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T06:13:52.833Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T06:14:27.855Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T06:14:27.855Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T06:14:27.860Z"}
+{"level":"info","message":"Received GET request to /","service":"api-gateway","timestamp":"2026-03-14T06:17:05.556Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T06:17:05.556Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T07:10:43.601Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T07:10:43.601Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-14T07:10:43.607Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T07:10:57.786Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T07:10:57.786Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T07:10:57.896Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T07:11:11.194Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T07:11:11.194Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-14T07:11:11.206Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T07:11:19.343Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T07:11:19.343Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T07:11:19.375Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T07:11:22.954Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:11:22.954Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T07:11:22.982Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T07:11:30.214Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:11:30.214Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T07:11:30.218Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:35:13.800Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:35:13.800Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-14T07:35:13.800Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T07:35:17.530Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T07:35:17.530Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T07:35:17.617Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:35:47.672Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:35:47.673Z"}
+{"level":"info","message":"Response received from user service 404","service":"api-gateway","timestamp":"2026-03-14T07:35:47.696Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:36:08.656Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:36:08.656Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T07:36:08.694Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:36:13.995Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:36:13.995Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T07:36:14.003Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:36:15.321Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:36:15.321Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T07:36:15.325Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:36:16.298Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:36:16.298Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T07:36:16.303Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T07:36:17.125Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T07:36:17.125Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T07:36:17.129Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T08:28:35.385Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T08:28:35.386Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-14T08:28:35.388Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-14T08:30:40.336Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-14T08:30:40.338Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-14T08:30:40.338Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-14T08:30:40.338Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T08:30:43.852Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T08:30:43.852Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-14T08:30:43.856Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T08:54:16.689Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T08:54:16.690Z"}
+{"level":"warn","message":"Invalid or expired token","service":"api-gateway","timestamp":"2026-03-14T08:54:16.691Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-14T08:54:19.167Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T08:54:19.167Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T08:54:19.278Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T08:58:57.106Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T08:58:57.106Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T08:58:57.147Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T09:10:16.964Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T09:10:16.964Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-14T09:12:03.948Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T09:12:03.948Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T09:12:04.008Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T09:12:13.502Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T09:12:13.503Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T09:12:13.526Z"}
+{"level":"info","message":"Received GET request to /","service":"api-gateway","timestamp":"2026-03-14T11:26:56.198Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:26:56.198Z"}
+{"level":"info","message":"Received GET request to /","service":"api-gateway","timestamp":"2026-03-14T11:31:39.630Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:31:39.630Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T11:52:59.742Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:52:59.743Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-14T11:53:02.942Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:53:02.943Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T11:53:03.116Z"}
+{"level":"info","message":"Received DELETE request to /v1/posts/deletepost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T11:54:31.456Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:54:31.456Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T11:54:58.751Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:54:58.751Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-14T11:54:59.212Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T11:55:28.667Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:55:28.667Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T11:55:28.695Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T11:55:44.522Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:55:44.523Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-14T11:55:44.539Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b50a178a0847ddeb654114","service":"api-gateway","timestamp":"2026-03-14T11:56:16.752Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:56:16.752Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-14T11:56:16.780Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T11:56:39.362Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T11:56:39.362Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-14T11:56:39.403Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T11:57:52.672Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T11:57:52.672Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T11:57:52.714Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54d40f682ce52602cc22a","service":"api-gateway","timestamp":"2026-03-14T11:58:19.429Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:58:19.429Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T11:58:19.452Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b54d40f682ce52602cc22a","service":"api-gateway","timestamp":"2026-03-14T11:59:50.382Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T11:59:50.382Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T11:59:50.401Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:00:01.247Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:00:01.248Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:00:01.253Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T12:00:14.477Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T12:00:14.477Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:00:14.498Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:00:16.934Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:00:16.934Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:00:16.939Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:00:32.075Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:00:32.076Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:00:32.100Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:00:46.390Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:00:46.390Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:00:46.395Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:00:47.261Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:00:47.261Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:00:47.267Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:00:47.871Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:00:47.872Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:00:47.876Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54cf7475e6084c5ef267a","service":"api-gateway","timestamp":"2026-03-14T12:01:44.552Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:01:44.552Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:01:44.571Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b54cf7475e6084c5ef267a","service":"api-gateway","timestamp":"2026-03-14T12:02:47.965Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:02:47.966Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:02:47.993Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:02:51.690Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:02:51.690Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:02:51.693Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54cf7475e6084c5ef267a","service":"api-gateway","timestamp":"2026-03-14T12:03:03.134Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:03:03.134Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:03:03.137Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:05:20.023Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:05:20.023Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:05:20.027Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b54cf7475e6084c5ef267a","service":"api-gateway","timestamp":"2026-03-14T12:07:00.341Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:07:00.341Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-14T12:07:00.372Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:07:05.787Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:07:05.787Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:07:05.816Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T12:07:20.026Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T12:07:20.026Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:07:20.055Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:07:22.774Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:07:22.775Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:07:22.780Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:07:39.161Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:07:39.161Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:07:39.167Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:07:39.887Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:07:39.887Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:07:39.892Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:24:26.408Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:24:26.408Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-14T12:24:29.810Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:24:29.810Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:24:29.888Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:24:32.411Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:24:32.411Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:24:32.439Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:24:52.874Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:24:52.875Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:24:52.891Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:24:55.786Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:24:55.786Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:24:55.790Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:25:11.317Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:25:11.317Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:25:11.335Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:25:15.440Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:25:15.440Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:25:15.445Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:25:24.686Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:25:24.686Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:25:24.691Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:25:28.520Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:25:28.520Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:25:28.523Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:27:44.447Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:27:44.447Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:27:44.468Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:27:49.940Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:27:49.940Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:27:49.947Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:28:11.699Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:28:11.699Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-14T12:28:11.716Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:28:17.776Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:28:17.776Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:28:17.778Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:28:53.423Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:28:53.423Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:28:53.427Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:31:43.417Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:31:43.417Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:31:43.461Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:31:49.538Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:31:49.538Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:31:49.541Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:32:17.748Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:32:17.748Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-14T12:32:17.785Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:32:27.917Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:32:27.917Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:32:27.923Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-14T12:32:31.486Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-14T12:32:31.486Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:32:31.518Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:32:35.507Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:32:35.507Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:32:35.511Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:32:38.789Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:32:38.790Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:32:38.794Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:32:39.865Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:32:39.866Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-14T12:32:39.870Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:33:18.398Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:33:18.398Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:33:18.444Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b54f78ee60f14445d81b7c","service":"api-gateway","timestamp":"2026-03-14T12:33:23.583Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:33:23.583Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-14T12:33:23.602Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b5555ff626acefc0ca668d","service":"api-gateway","timestamp":"2026-03-14T12:33:37.578Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:33:37.578Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:33:37.594Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b5555ff626acefc0ca668d","service":"api-gateway","timestamp":"2026-03-14T12:33:43.766Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:33:43.766Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:33:43.782Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-14T12:33:48.385Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-14T12:33:48.386Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-14T12:33:48.411Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T04:59:00.508Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T04:59:00.509Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T04:59:00.509Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T04:59:00.510Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:04:09.250Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:04:09.252Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:09.252Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:09.252Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:04:09.252Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:04:14.042Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:04:14.043Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:14.043Z"}
+{"level":"info","message":"EMdia service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:14.043Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:04:14.043Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:04:16.053Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:04:16.055Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:16.055Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:16.055Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:04:16.055Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:04:20.322Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:04:20.324Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:04:20.324Z"}
+{"level":"info","message":"Media service is running on port undefined","service":"api-gateway","timestamp":"2026-03-16T05:04:20.324Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:04:20.324Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:05:18.594Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:05:18.596Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:05:18.596Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:05:18.596Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:05:18.597Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:23:54.407Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:23:54.409Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:23:54.409Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:23:54.409Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:23:54.410Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:23:55.429Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:23:55.430Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:23:55.430Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:23:55.430Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:23:55.430Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:23:58.819Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:23:58.820Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:23:58.820Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:23:58.820Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:23:58.820Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:24:01.925Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:24:01.926Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:24:01.926Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:24:01.926Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:24:01.926Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:24:09.041Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:24:09.042Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:24:09.042Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:24:09.042Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:24:09.042Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:24:12.101Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:24:12.102Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:24:12.102Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:24:12.103Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:24:12.103Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:34:52.066Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:34:52.067Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:34:52.067Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:34:52.067Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:34:52.067Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:35:08.574Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:35:08.576Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:35:08.576Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:35:08.576Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:35:08.576Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:35:10.358Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:35:10.359Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:35:10.359Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:35:10.359Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:35:10.359Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:35:23.259Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:35:23.260Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:35:23.260Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:35:23.260Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:35:23.260Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:35:35.769Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:35:35.770Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:35:35.770Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:35:35.770Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:35:35.770Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:36:59.136Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:36:59.137Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:36:59.137Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:36:59.137Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:36:59.137Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:37:03.566Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:37:03.567Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:37:03.567Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:37:03.567Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:37:03.567Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:37:05.693Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:37:05.694Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:37:05.695Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:37:05.695Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:37:05.695Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:38:08.482Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:38:08.483Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:38:08.483Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:38:08.484Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:38:08.484Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:38:13.713Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:38:13.715Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:38:13.715Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:38:13.715Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:38:13.715Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:38:16.747Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:38:16.749Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:38:16.749Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:38:16.749Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:38:16.749Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-16T05:40:39.758Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T05:40:39.759Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-16T05:40:39.844Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:42:34.980Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:42:34.981Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:42:34.982Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:42:34.982Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:42:34.982Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:42:47.596Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:42:47.597Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:42:47.598Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:42:47.598Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:42:47.598Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T05:50:23.153Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T05:50:23.154Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-16T05:50:23.179Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-16T05:50:36.017Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T05:50:36.017Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-16T05:50:36.044Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-16T05:50:38.968Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-16T05:50:38.969Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-16T05:50:39.049Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T05:51:04.739Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T05:51:04.739Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-16T05:51:04.746Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:55:09.087Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:55:09.089Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:55:09.089Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:55:09.089Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:55:09.089Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:55:12.451Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:55:12.452Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:55:12.452Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:55:12.452Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:55:12.452Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:55:18.149Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:55:18.150Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:55:18.151Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:55:18.151Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:55:18.151Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T05:55:20.056Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T05:55:20.057Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T05:55:20.057Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T05:55:20.057Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T05:55:20.057Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T05:55:31.169Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T05:55:31.170Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T06:00:07.580Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T06:00:07.581Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T06:00:07.581Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T06:00:07.581Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T06:00:07.581Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T06:02:44.394Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T06:02:44.395Z"}
+{"level":"error","message":"Proxy error socket hang up","service":"api-gateway","timestamp":"2026-03-16T06:03:53.292Z"}
+{"code":"ECONNRESET","level":"error","message":"Proxy error socket hang up","service":"api-gateway","stack":"Error: socket hang up\n    at Socket.socketOnEnd (node:_http_client:599:25)\n    at Socket.emit (node:events:520:22)\n    at endReadableNT (node:internal/streams/readable:1729:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)","timestamp":"2026-03-16T06:03:53.294Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T06:04:49.768Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T06:04:49.768Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T06:07:43.456Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T06:07:43.457Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T06:07:43.457Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T06:07:43.457Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T06:07:43.457Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-16T06:08:45.587Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T06:08:45.588Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-16T06:08:45.637Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T06:08:56.795Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T06:08:56.796Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T06:09:58.587Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T06:09:58.588Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T06:09:58.589Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T06:09:58.589Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T06:09:58.589Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T06:10:00.261Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T06:10:00.261Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-16T06:10:07.851Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-16T06:10:07.852Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-16T06:10:07.852Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-16T06:10:07.852Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-16T06:10:07.852Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-16T06:12:29.605Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-16T06:12:29.606Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-16T06:12:31.288Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-17T03:55:27.298Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-17T03:55:27.299Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-17T03:55:27.299Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-17T03:55:27.299Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-17T03:55:27.299Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-17T03:57:49.487Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T03:57:49.488Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T03:57:49.561Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-17T03:57:53.038Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T03:57:53.038Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-17T03:57:53.077Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-17T03:57:55.517Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-17T03:57:55.517Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T03:57:55.584Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-17T03:58:06.144Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T03:58:06.144Z"}
+{"level":"info","message":"Response received from user service 404","service":"api-gateway","timestamp":"2026-03-17T03:58:06.161Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-17T03:58:21.827Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T03:58:21.828Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-17T03:58:21.872Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-17T03:58:30.891Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T03:58:30.891Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-17T03:58:30.927Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-17T05:05:15.611Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-17T05:05:15.612Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-17T05:05:15.612Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-17T05:05:15.612Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-17T05:05:15.612Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-17T06:37:49.751Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:37:49.752Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:37:49.836Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-17T06:38:27.678Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:38:27.679Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:38:29.684Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-17T06:41:23.075Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-17T06:41:23.075Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:41:23.116Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T06:41:42.670Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:41:42.671Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:41:42.702Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b8f79373b136f633a8d596","service":"api-gateway","timestamp":"2026-03-17T06:44:06.397Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:44:06.398Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-17T06:44:06.431Z"}
+{"level":"info","message":"Received GET request to /","service":"api-gateway","timestamp":"2026-03-17T06:44:35.144Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:44:35.144Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b8f79373b136f633a8d596","service":"api-gateway","timestamp":"2026-03-17T06:45:25.891Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:45:25.891Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-17T06:45:25.929Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T06:45:48.266Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:45:48.267Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-17T06:45:48.274Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69b8f79373b136f633a8d596","service":"api-gateway","timestamp":"2026-03-17T06:47:27.954Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:47:27.954Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-17T06:47:27.973Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T06:47:31.893Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:47:31.893Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:47:31.923Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-17T06:48:05.588Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-17T06:48:05.588Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:48:05.625Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T06:48:09.627Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:48:09.627Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:48:09.647Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b8f925e7e9fa96ad8aae6f","service":"api-gateway","timestamp":"2026-03-17T06:49:27.405Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:49:27.405Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:49:27.424Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T06:57:51.224Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:57:51.224Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-17T06:57:56.687Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:57:56.688Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:57:56.747Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T06:57:59.375Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T06:57:59.376Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T06:57:59.399Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T07:09:08.145Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T07:09:08.146Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T07:09:08.525Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-17T07:09:24.645Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-17T07:09:24.645Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T07:09:24.675Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-17T07:09:27.098Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T07:09:27.099Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T07:09:27.119Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69b8fe24e7e9fa96ad8aae78","service":"api-gateway","timestamp":"2026-03-17T07:10:01.094Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-17T07:10:01.095Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-17T07:10:01.111Z"}
+{"level":"info","message":"API GATEWAY is running on port 3000","service":"api-gateway","timestamp":"2026-03-20T03:30:53.348Z"}
+{"level":"info","message":"User service is running on port http://localhost:3001","service":"api-gateway","timestamp":"2026-03-20T03:30:53.349Z"}
+{"level":"info","message":"Post service is running on port http://localhost:3002","service":"api-gateway","timestamp":"2026-03-20T03:30:53.349Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3003","service":"api-gateway","timestamp":"2026-03-20T03:30:53.349Z"}
+{"level":"info","message":"Media service is running on port http://localhost:3004","service":"api-gateway","timestamp":"2026-03-20T03:30:53.349Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-20T03:30:53.349Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-20T03:33:30.517Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:33:30.517Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:33:30.615Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T03:33:48.448Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:33:48.448Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T03:33:48.488Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T03:36:28.189Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:36:28.189Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:36:28.240Z"}
+{"level":"info","message":"Received POST request to /v1/search/createsearchpost","service":"api-gateway","timestamp":"2026-03-20T03:46:48.231Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:46:48.231Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T03:46:48.268Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts","service":"api-gateway","timestamp":"2026-03-20T03:48:49.257Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:48:49.257Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts","service":"api-gateway","timestamp":"2026-03-20T03:48:52.991Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:48:52.992Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T03:49:13.424Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:49:13.424Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:49:13.477Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts","service":"api-gateway","timestamp":"2026-03-20T03:49:18.536Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:49:18.536Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T03:49:18.571Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts","service":"api-gateway","timestamp":"2026-03-20T03:50:21.936Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:50:21.936Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-20T03:50:21.957Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T03:50:43.584Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:50:43.584Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:50:43.623Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T03:54:33.933Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:54:33.934Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:54:33.952Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T03:57:09.349Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:57:09.349Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:57:09.398Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcc4f988cc8b4ec256dcf7","service":"api-gateway","timestamp":"2026-03-20T03:57:20.096Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:57:20.096Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:57:20.121Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T03:57:24.203Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:57:24.203Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:57:24.228Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcc41388cc8b4ec256dcf5","service":"api-gateway","timestamp":"2026-03-20T03:57:36.628Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:57:36.629Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:57:36.647Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T03:57:41.097Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T03:57:41.098Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:57:41.124Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T03:57:47.525Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T03:57:47.525Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T03:57:47.554Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:00:46.896Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:00:46.896Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:00:46.939Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:05:12.541Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:05:12.541Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T04:05:19.219Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T04:05:19.219Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:05:19.270Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:05:32.721Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:05:32.722Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:05:32.745Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T04:06:42.379Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T04:06:42.380Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:06:42.412Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcc5bb09b6153dace8ed95","service":"api-gateway","timestamp":"2026-03-20T04:06:57.878Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T04:06:57.878Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:06:57.897Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcc5bb09b6153dace8ed95","service":"api-gateway","timestamp":"2026-03-20T04:08:20.661Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T04:08:20.661Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-20T04:08:20.688Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T04:08:29.300Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T04:08:29.300Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:08:29.322Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcc78cc08f4662d6c7c398","service":"api-gateway","timestamp":"2026-03-20T04:08:37.974Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T04:08:37.974Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:08:37.992Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:08:47.109Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:08:47.109Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:08:47.128Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:11:39.629Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:11:39.629Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:11:39.670Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:12:58.188Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:12:58.188Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:12:58.231Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:14:20.127Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:14:20.127Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:14:20.148Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T04:14:34.588Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T04:14:34.589Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T04:14:34.608Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts","service":"api-gateway","timestamp":"2026-03-20T05:29:10.178Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:29:10.179Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T05:29:17.430Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:29:17.430Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:29:17.501Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts","service":"api-gateway","timestamp":"2026-03-20T05:29:31.338Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:29:31.338Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-20T05:29:31.362Z"}
+{"level":"info","message":"Received GET request to /v1/search/getallsearchposts?query=testing","service":"api-gateway","timestamp":"2026-03-20T05:30:15.600Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:30:15.600Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T05:30:15.624Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T05:31:55.542Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:31:55.542Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T05:31:55.563Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-20T05:44:52.750Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:44:52.750Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T05:44:55.998Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:44:55.998Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:44:56.062Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T05:45:06.071Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T05:45:06.071Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:45:06.129Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-20T05:45:11.712Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:45:11.712Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:45:13.776Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T05:45:19.434Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:45:19.434Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:45:19.467Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcdee27ca10b6956affac4","service":"api-gateway","timestamp":"2026-03-20T05:46:43.746Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:46:43.746Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:46:43.766Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T05:46:50.920Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:46:50.921Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T05:46:50.935Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T05:46:55.553Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:46:55.553Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T05:46:55.565Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T05:57:01.231Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:57:01.231Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:57:01.258Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T05:57:19.691Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T05:57:19.691Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:57:19.711Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T05:59:11.455Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T05:59:11.455Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T05:59:11.482Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:00:05.967Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:00:05.967Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T06:00:09.861Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:00:09.861Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:00:09.928Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:00:15.623Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:00:15.623Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:00:17.360Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:01:28.038Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:01:28.038Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:01:29.719Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:01:36.776Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:01:36.776Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:01:36.781Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:01:47.780Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:01:47.780Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:01:47.785Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:02:35.193Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:02:35.193Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:02:35.225Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:02:39.788Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:02:39.788Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:02:39.803Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:02:40.520Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:02:40.520Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:02:40.537Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:02:41.177Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:02:41.178Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:02:41.192Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:03:25.722Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:03:25.722Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:03:25.729Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:04:41.056Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:04:41.057Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:04:42.865Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:04:49.712Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:04:49.713Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:04:49.740Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:05:37.248Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:05:37.248Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:05:39.125Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:05:47.549Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:05:47.549Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:05:47.554Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:07:12.591Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:07:12.591Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:07:12.596Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bcdee27ca10b6956affac4","service":"api-gateway","timestamp":"2026-03-20T06:07:48.407Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:07:48.407Z"}
+{"level":"info","message":"Response received from user service 401","service":"api-gateway","timestamp":"2026-03-20T06:07:48.433Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:07:51.968Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:07:51.968Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:07:51.973Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:08:04.142Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:08:04.142Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:08:04.158Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bce1bf7ca10b6956affacb","service":"api-gateway","timestamp":"2026-03-20T06:08:10.374Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:08:10.375Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:08:10.393Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:08:18.714Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:08:18.714Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:08:18.734Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T06:09:24.375Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:09:24.376Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:09:24.401Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:09:37.645Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:09:37.645Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:09:39.191Z"}
+{"level":"info","message":"Received GET request to /v1/post/getpost/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:09:54.655Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:09:54.656Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:09:54.672Z"}
+{"level":"info","message":"Received PUT request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:13:19.108Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:13:19.109Z"}
+{"level":"info","message":"Response received from user service 404","service":"api-gateway","timestamp":"2026-03-20T06:13:19.124Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:13:24.621Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:13:24.621Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:13:26.469Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:14:27.054Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:14:27.054Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:14:28.813Z"}
+{"level":"info","message":"Received POST request to /v1/auth/logout","service":"api-gateway","timestamp":"2026-03-20T06:15:12.041Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:15:12.041Z"}
+{"level":"info","message":"Response received from user service 400","service":"api-gateway","timestamp":"2026-03-20T06:15:12.050Z"}
+{"level":"info","message":"Received POST request to /v1/auth/login","service":"api-gateway","timestamp":"2026-03-20T06:15:15.910Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:15:15.910Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:15:15.988Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:15:25.260Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:15:25.260Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:15:27.050Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:18:11.819Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:18:11.819Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:18:13.681Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:18:51.552Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:18:51.552Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:19:03.225Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T06:19:37.128Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:19:37.128Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:19:37.187Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:19:41.226Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:19:41.226Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:19:53.287Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:25:56.561Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:25:56.562Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:25:56.582Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:26:46.829Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:26:46.829Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:26:58.546Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T06:28:07.425Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:28:07.426Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:28:07.467Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:28:18.208Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:28:18.209Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:28:18.235Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:28:31.064Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:28:31.065Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:28:42.763Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:31:49.301Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:31:49.301Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:31:51.065Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:33:04.392Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:33:04.392Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:33:16.434Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmediaforpostid/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:34:40.363Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:34:40.364Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:34:51.986Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-20T06:44:49.453Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:44:49.453Z"}
+{"level":"info","message":"Received POST request to /v1/auth/refreshtoken","service":"api-gateway","timestamp":"2026-03-20T06:44:52.542Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:44:52.542Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:44:52.594Z"}
+{"level":"info","message":"Received POST request to /v1/media/uploadmedia","service":"api-gateway","timestamp":"2026-03-20T06:44:56.968Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:44:56.968Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:44:58.704Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T06:45:03.543Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:45:03.543Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:45:03.568Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T06:45:28.429Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:45:28.429Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:45:38.464Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T06:45:42.028Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:45:42.028Z"}
+{"level":"info","message":"Response received from user service 500","service":"api-gateway","timestamp":"2026-03-20T06:45:52.037Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:46:50.756Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:46:50.756Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:46:50.799Z"}
+{"level":"info","message":"Received DELETE request to /v1/post/deletepost/69bce4947ca10b6956affad6","service":"api-gateway","timestamp":"2026-03-20T06:47:12.487Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:47:12.487Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:47:12.509Z"}
+{"level":"info","message":"Received GET request to /v1/post/getallposts","service":"api-gateway","timestamp":"2026-03-20T06:47:15.196Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:47:15.196Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:47:15.222Z"}
+{"level":"info","message":"Received POST request to /v1/post/createpost","service":"api-gateway","timestamp":"2026-03-20T06:47:24.447Z"}
+{"level":"info","message":"Request body [object Object]","service":"api-gateway","timestamp":"2026-03-20T06:47:24.447Z"}
+{"level":"info","message":"Response received from user service 201","service":"api-gateway","timestamp":"2026-03-20T06:47:24.477Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:47:33.155Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:47:33.155Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:47:33.180Z"}
+{"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:47:42.060Z"}
+{"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:47:42.060Z"}
+{"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:47:42.073Z"}
