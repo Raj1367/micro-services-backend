@@ -1,3 +1,10 @@
-node_modules
-.env
+# Logs
+combine-log
+error-log
+
+# Node modules (if not already added)
+node_modules/
+
+# Docker (optional, if needed)
 *.log
+.env
