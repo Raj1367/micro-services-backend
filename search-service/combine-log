@@ -183,3 +183,9 @@
 {"level":"info","message":"Search post created 69bce4947ca10b6956affad6 69bce4945c8cb1011e007156","service":"search-service","timestamp":"2026-03-20T06:09:24.413Z"}
 {"level":"info","message":"Search post deleted 69bce4947ca10b6956affad6 69bce4945c8cb1011e007156","service":"search-service","timestamp":"2026-03-20T06:47:12.523Z"}
 {"level":"info","message":"Search post created 69bced7c23669b2d4125535b 69bced7c5c8cb1011e007159","service":"search-service","timestamp":"2026-03-20T06:47:24.486Z"}
+{"level":"info","message":"connected to database","service":"search-service","timestamp":"2026-03-21T05:04:39.201Z"}
+{"level":"info","message":"Redis connected successfully","service":"search-service","timestamp":"2026-03-21T05:04:39.209Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2026-03-21T05:04:39.227Z"}
+{"level":"info","message":"Listening to events: post.created","service":"search-service","timestamp":"2026-03-21T05:04:39.232Z"}
+{"level":"info","message":"Listening to events: post.deleted","service":"search-service","timestamp":"2026-03-21T05:04:39.236Z"}
+{"level":"info","message":"connected to server","service":"search-service","timestamp":"2026-03-21T05:04:39.237Z"}

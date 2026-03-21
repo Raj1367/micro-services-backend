@@ -1529,3 +1529,7 @@
 {"level":"info","message":"Redis connected successfully","service":"post-service","timestamp":"2026-03-20T07:00:34.629Z"}
 {"level":"info","message":"Connected to RabbitMQ","service":"post-service","timestamp":"2026-03-20T07:00:34.645Z"}
 {"level":"info","message":"connected to server","service":"post-service","timestamp":"2026-03-20T07:00:34.646Z"}
+{"level":"info","message":"connected to database","service":"post-service","timestamp":"2026-03-21T05:03:58.172Z"}
+{"level":"info","message":"Redis connected successfully","service":"post-service","timestamp":"2026-03-21T05:03:58.191Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"post-service","timestamp":"2026-03-21T05:03:58.199Z"}
+{"level":"info","message":"connected to server","service":"post-service","timestamp":"2026-03-21T05:03:58.199Z"}

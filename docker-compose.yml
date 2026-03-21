@@ -2,7 +2,7 @@ services:
   api-gateway:
     build: ./api-gateway
     ports:
-      -8000:8000
+      - "8000:8000"
     env_file:
       - ./api-gateway/.env
     depends_on:
@@ -11,7 +11,7 @@ services:
     environment:
       - REDIS_URL=redis://redis:6379
       - RABBITMQ_URL=amqp://rabbitmq:5672
-    
+
   user-service:
     build: ./user-service
     env_file:
@@ -33,7 +33,7 @@ services:
     environment:
       - REDIS_URL=redis://redis:6379
       - RABBITMQ_URL=amqp://rabbitmq:5672
-  
+
   media-service:
     build: ./media-service
     env_file:
@@ -44,7 +44,7 @@ services:
     environment:
       - REDIS_URL=redis://redis:6379
       - RABBITMQ_URL=amqp://rabbitmq:5672
-  
+
   search-service:
     build: ./search-service
     env_file:
@@ -56,19 +56,18 @@ services:
       - REDIS_URL=redis://redis:6379
       - RABBITMQ_URL=amqp://rabbitmq:5672
 
-redis:
-  image: redis:apline
-  ports: 
-      - "6379:6379" 
-  
-rabbitmq:
-  image: rabbitmq:3-management
-  ports: 
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
       - "5672:5672"
       - "15672:15672"
-
-healthcheck:
-  test: ["CMD","rabbitmq-diagnostics","-q","ping"]
-  interval: 30s
-  timeout: 10s
-  retires: 10
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 5

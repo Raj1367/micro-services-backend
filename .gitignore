@@ -2,7 +2,7 @@
 combine-log
 error-log
 
-# Node modules (if not already added)
+# Node modules 
 node_modules/
 
 # Docker (optional, if needed)

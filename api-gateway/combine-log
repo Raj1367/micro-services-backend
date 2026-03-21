@@ -937,3 +937,9 @@
 {"level":"info","message":"Received GET request to /v1/media/getallmedias","service":"api-gateway","timestamp":"2026-03-20T06:47:42.060Z"}
 {"level":"info","message":"Request body undefined","service":"api-gateway","timestamp":"2026-03-20T06:47:42.060Z"}
 {"level":"info","message":"Response received from user service 200","service":"api-gateway","timestamp":"2026-03-20T06:47:42.073Z"}
+{"level":"info","message":"API GATEWAY is running on port 8000","service":"api-gateway","timestamp":"2026-03-21T05:03:29.720Z"}
+{"level":"info","message":"User service is running on port http://localhost:8001","service":"api-gateway","timestamp":"2026-03-21T05:03:29.721Z"}
+{"level":"info","message":"Post service is running on port http://localhost:8002","service":"api-gateway","timestamp":"2026-03-21T05:03:29.722Z"}
+{"level":"info","message":"Media service is running on port http://localhost:8003","service":"api-gateway","timestamp":"2026-03-21T05:03:29.722Z"}
+{"level":"info","message":"Media service is running on port http://localhost:8004","service":"api-gateway","timestamp":"2026-03-21T05:03:29.722Z"}
+{"level":"info","message":"Redis Url redis://localhost:6379","service":"api-gateway","timestamp":"2026-03-21T05:03:29.722Z"}

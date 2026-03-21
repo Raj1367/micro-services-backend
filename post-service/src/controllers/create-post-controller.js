@@ -1,4 +1,3 @@
-import { mediaModel } from "../../../media-service/src/model/mediaModel.js";
 import { logger } from "../../../user-service/src/utils/logger.js";
 import { PostModel } from "../model/postModel.js";
 import { publishEvent } from "../rabbitmq/events.js";
