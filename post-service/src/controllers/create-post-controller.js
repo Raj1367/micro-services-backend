@@ -1,4 +1,4 @@
-import { logger } from "../../../user-service/src/utils/logger.js";
+import { logger } from "../utils/logger.js";
 import { PostModel } from "../model/postModel.js";
 import { publishEvent } from "../rabbitmq/events.js";
 import { invalidateRedisCache } from "../utils/clearRedisCache.js";
